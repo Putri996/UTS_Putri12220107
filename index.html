@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-container">
+    <h1 class="brand">Royal Dashboard</h1>
+    <input type="text" class="searchbar" placeholder="Cari Kelas, Dokumen, Aktivitas dll...">
+  </div>
+</header>
+
+<!-- PAGE WRAPPER -->
+<div class="page-wrapper">
+
+  <!-- SIDEBAR -->
+  <nav class="sidebar">
+    <ul>
+      <li class="menu-item active">Home</li>
+      <li class="menu-item">Mahasiswa</li>
+      <li class="menu-item">Kelas</li>
+      <li class="menu-item">Aktifitas</li>
+      <li class="menu-item">Statistik</li>
+      <li class="menu-item">Dokumen</li>
+
+      <li class="menu-item no-hover settings">Settings</li>
+      <li class="menu-item no-hover signout">Sign Out</li>
+    </ul>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="content">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+
+        <h2 class="hero-title">
+          Selamat Datang,
+          <span id="nama">Nama Mahasiswa</span> —
+          <span id="kelas">SI-3X</span>
+        </h2>
+
+        <p>Kamu memiliki Statistik, 3 Progres Kelas, 4 Aktifitas Selanjutnya dan 3 Lampiran Dokumen yang ada pada aplikasi ini.</p>
+      </div>
+
+      <img src="pasfoto11.png" alt="Avatar" class="avatar">
+    </section>
+
+    <!-- GRID -->
+    <div class="grid">
+
+      <!-- Statistik -->
+      <section class="card chart-card">
+        <h3>Statistik Mahasiswa</h3>
+        <div class="chart-box">
+          <img src="Chart.jpg" class="chart-img" alt="Chart">
+        </div>
+      </section>
+
+      <!-- PROGRES -->
+      <section class="card">
+        <h3>Progres Kelas</h3>
+
+        <div class="mini-card">
+          <span class="title">Matakuliah A</span>
+          <span class="info">78 Pendaftar</span>
+        </div>
+        <div class="mini-card">
+          <span class="title">Matakuliah B</span>
+          <span class="info">30 Pendaftar</span>
+        </div>
+        <div class="mini-card">
+          <span class="title">Matakuliah C</span>
+          <span class="info">40 Pendaftar</span>
+        </div>
+        <div class="mini-card">
+          <span class="title">Matakuliah D</span>
+          <span class="info">10 Pendaftar</span>
+        </div>
+
+      </section>
+
+      <!-- AKTIVITAS -->
+      <section class="card">
+        <h3>Aktifitas Selanjutnya</h3>
+
+        <div class="mini-card">
+          <span class="title">Perkuliahan Daring 1</span>
+          <span class="info">Senin, 15 Januari 2025</span>
+        </div>
+        <div class="mini-card">
+          <span class="title">Perkuliahan Daring 1</span>
+          <span class="info">Selasa, 15 Februari 2025</span>
+        </div>
+        <div class="mini-card">
+          <span class="title">Perkuliahan Daring 1</span>
+          <span class="info">Rabu, 15 Maret 2025</span>
+        </div>
+        <div class="mini-card">
+          <span class="title">Perkuliahan Daring 1</span>
+          <span class="info">Kamis, 15 April 2025</span>
+        </div>
+
+      </section>
+
+    </div>
+
+    <!-- LAMPIRAN -->
+    <section class="lampiran-section">
+      <h3 class="lamp-title">Lampiran</h3>
+
+      <div class="lamp-row">
+        <p><strong>Lampiran Dokumen 1</strong> - Matakuliah A | Tugas Bersama Perkuliahan Daring</p>
+        <a href="#">Lihat Dokumen</a>
+      </div>
+
+      <div class="lamp-row">
+        <p><strong>Lampiran Dokumen 2</strong> - Matakuliah B | Tugas Bersama Perkuliahan Daring</p>
+        <a href="#">Lihat Dokumen</a>
+      </div>
+
+      <div class="lamp-row">
+        <p><strong>Lampiran Dokumen 3</strong> - Matakuliah C | Tugas Bersama Perkuliahan Daring</p>
+        <a href="#">Lihat Dokumen</a>
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
